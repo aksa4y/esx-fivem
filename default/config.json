@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "general": {
+    "serverName": "Test-Server"
+  },
+  "server": {
+    "dataPath": "E:/txData/ESXLegacy_ED5DDF.base/"
+  }
+}

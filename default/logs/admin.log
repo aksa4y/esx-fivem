@@ -1,0 +1,10 @@
+================================================================
+======== txAdmin v8.0.1 atop fxserver 25770 Starting - 26.04.2026, 03:34:35
+================================================================
+[03:35:13][Prosto_Lina] created admins file
+[03:35:49][Prosto_Lina] Config changes: general.serverName
+[03:35:49][Prosto_Lina] Changing global settings via setup stepper and started Deployer.
+[03:35:51][Prosto_Lina] Setting recipe.
+[03:36:22][Prosto_Lina] Running recipe.
+[03:37:21][Prosto_Lina] Config changes: server.dataPath
+[03:37:21][Prosto_Lina] Completed and committed server deploy.
